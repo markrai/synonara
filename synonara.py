@@ -57,6 +57,50 @@ MEDIA_EXTENSIONS = {
     '.cr2',
     '.raw',
     '.on1',  # ON1 Photo RAW
+    # Additional image formats
+    '.webp',
+    '.svg',
+    '.heif',
+    '.dng',  # Adobe Digital Negative
+    '.orf',  # Olympus RAW
+    '.arw',  # Sony RAW
+    '.psd',  # Adobe Photoshop
+    '.xmp',  # Adobe metadata sidecar
+    '.raf',  # Fujifilm RAW
+    '.srw',  # Samsung RAW
+    '.rw2',  # Panasonic RAW
+    '.rwl',  # Leica RAW
+    '.3fr',  # Hasselblad RAW
+    '.ari',  # ARRIRAW
+    '.bay',  # Casio RAW
+    '.crw',  # Canon RAW (older format)
+    '.cap',  # Phase One RAW
+    '.data',  # Raw image data
+    '.dcs',  # Kodak DCS
+    '.dcr',  # Kodak DCR
+    '.drf',  # Pentax RAW
+    '.eip',  # Enhanced Image Package
+    '.erf',  # Epson RAW
+    '.fff',  # Imacon/Hasselblad RAW
+    '.gpr',  # GoPro RAW
+    '.iiq',  # Phase One RAW
+    '.k25',  # Kodak K25
+    '.kdc',  # Kodak KDC
+    '.mdc',  # Minolta RAW
+    '.mef',  # Mamiya RAW
+    '.mos',  # Creo Leaf RAW
+    '.mrw',  # Minolta RAW
+    '.nrw',  # Nikon RAW (NEF variant)
+    '.obm',  # Olympus RAW
+    '.pef',  # Pentax RAW
+    '.ptx',  # Pentax RAW
+    '.pxn',  # Logitech RAW
+    '.r3d',  # Red Digital Cinema RAW
+    '.rwz',  # Rawzor compressed RAW
+    '.sr2',  # Sony RAW
+    '.srf',  # Sony RAW
+    '.x3f',  # Sigma RAW
+    # Video formats
     '.mp4',
     '.mov',
     '.avi',
